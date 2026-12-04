@@ -1,0 +1,119 @@
+{
+  "5": {
+    "basic": {
+      "N": 102757,
+      "E": 310090,
+      "avg_degree": 6.035403914088578,
+      "avg_clustering": 0.2260424373316839
+    },
+    "distance": {
+      "giant_size": 98583,
+      "avg_distance": 6.893080355301286,
+      "diameter_lower_bound": 36,
+      "lnN": 11.540122256558655,
+      "lnlnN": 2.4458298551796984,
+      "sampled_sources": 1500
+    },
+    "powerlaw": {
+      "ks": 0.037400545239563154,
+      "kmin": 25.0,
+      "gamma": 2.464105769029353,
+      "n_tail": 3107
+    },
+    "assortativity": {
+      "pearson_r": -0.05453036780045026,
+      "slope_all_k": -0.45975816331524033,
+      "slope_logbinned": -0.5008828420522702,
+      "knn_k1": 574.5391729522798,
+      "knn_kmax": 2.741232014388489,
+      "kmax": 4448
+    },
+    "conn_prob_distance": {
+      "alpha": 1.4292600625180172,
+      "nodes_with_coords": 102757,
+      "links_used": 310090,
+      "fit_range_um": [
+        100,
+        1000
+      ]
+    }
+  },
+  "10": {
+    "basic": {
+      "N": 102757,
+      "E": 310090,
+      "avg_degree": 6.035403914088578,
+      "avg_clustering": 0.2260424373316839
+    },
+    "distance": {
+      "giant_size": 98583,
+      "avg_distance": 6.859102428072453,
+      "diameter_lower_bound": 36,
+      "lnN": 11.540122256558655,
+      "lnlnN": 2.4458298551796984,
+      "sampled_sources": 1500
+    },
+    "powerlaw": {
+      "ks": 0.037400545239563154,
+      "kmin": 25.0,
+      "gamma": 2.464105769029353,
+      "n_tail": 3107
+    },
+    "assortativity": {
+      "pearson_r": -0.05453036780045026,
+      "slope_all_k": -0.45975816331524033,
+      "slope_logbinned": -0.5008828420522702,
+      "knn_k1": 574.5391729522798,
+      "knn_kmax": 2.741232014388489,
+      "kmax": 4448
+    },
+    "conn_prob_distance": {
+      "alpha": 1.4292600625180172,
+      "nodes_with_coords": 102757,
+      "links_used": 310090,
+      "fit_range_um": [
+        100,
+        1000
+      ]
+    }
+  },
+  "20": {
+    "basic": {
+      "N": 81409,
+      "E": 198167,
+      "avg_degree": 4.8684297804911,
+      "avg_clustering": 0.2407509362691126
+    },
+    "distance": {
+      "giant_size": 75849,
+      "avg_distance": 7.653048099952977,
+      "diameter_lower_bound": 37,
+      "lnN": 11.307241110989326,
+      "lnlnN": 2.4254433267718603,
+      "sampled_sources": 1500
+    },
+    "powerlaw": {
+      "ks": 0.03401498293323546,
+      "kmin": 25.0,
+      "gamma": 2.548331449420477,
+      "n_tail": 1999
+    },
+    "assortativity": {
+      "pearson_r": -0.06422537535122187,
+      "slope_all_k": -0.4691354602975268,
+      "slope_logbinned": -0.4895761935828315,
+      "knn_k1": 712.0673709900132,
+      "knn_kmax": 1.6544984190859442,
+      "kmax": 3479
+    },
+    "conn_prob_distance": {
+      "alpha": 1.4126733163416316,
+      "nodes_with_coords": 81409,
+      "links_used": 198167,
+      "fit_range_um": [
+        100,
+        1000
+      ]
+    }
+  }
+}
