@@ -1,0 +1,29 @@
+{
+ "5": {
+  "alpha": 1.4292600625180172,
+  "nodes_with_coords": 102757,
+  "links_used": 310090,
+  "fit_range_um": [
+   100,
+   1000
+  ]
+ },
+ "10": {
+  "alpha": 1.4292600625180172,
+  "nodes_with_coords": 102757,
+  "links_used": 310090,
+  "fit_range_um": [
+   100,
+   1000
+  ]
+ },
+ "20": {
+  "alpha": 1.4126733163416316,
+  "nodes_with_coords": 81409,
+  "links_used": 198167,
+  "fit_range_um": [
+   100,
+   1000
+  ]
+ }
+}
